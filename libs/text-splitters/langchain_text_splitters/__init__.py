@@ -47,7 +47,7 @@ if TYPE_CHECKING:
         SentenceTransformersTokenTextSplitter,
     )
     from langchain_text_splitters.spacy import SpacyTextSplitter
-
+    from langchain_text_splitters.wtp import WTPTextSplitter
 __all__ = [
     "CharacterTextSplitter",
     "ElementType",
@@ -72,6 +72,7 @@ __all__ = [
     "TextSplitter",
     "TokenTextSplitter",
     "Tokenizer",
+    "WTPTextSplitter",
     "split_text_on_tokens",
 ]
 
@@ -85,6 +86,7 @@ _LAZY_SPLITTERS: dict[str, str] = {
     "NLTKTextSplitter": "nltk",
     "SentenceTransformersTokenTextSplitter": "sentence_transformers",
     "SpacyTextSplitter": "spacy",
+    "WTPTextSplitter": "wtp",
 }
 
 
